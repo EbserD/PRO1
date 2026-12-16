@@ -10,7 +10,11 @@
 			"alefragnani.pascal-formatter",
 			"vscode-icons-team.vscode-icons",
 			"iulian-radu-at.vscode-tasks-sidebar",
-			"streetsidesoftware.code-spell-checker"
+			"streetsidesoftware.code-spell-checker",
+			"ms-vscode.cpptools",
 		]
+	},
+	"settings": {
+			"debug.allowBreakpointsEverywhere": true
 	}
 }
